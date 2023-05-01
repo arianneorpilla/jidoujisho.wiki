@@ -1,0 +1,7 @@
+## Introduction
+
+**jidoujisho** is a full-featured immersion language learning suite for mobile, which allows for instant dictionary lookups and seamless flashcard creation when playing video or audio, reading novels or manga, listening to songs, receiving text from a texthooker or chatbot, and more.
+
+The app is targeted towards language learners aiming for native-level comprehension by means of the [**input hypothesis**](https://en.wikipedia.org/wiki/Input_hypothesis).
+
+jidoujisho is intended for use alongside **[AnkiDroid](https://play.google.com/store/apps/details?id=com.ichi2.anki)** for flashcard creation. For Anki-specific documentation and support in regards to card types and formatting, please refer to their own [**user manual**](https://docs.ankidroid.org/) and **[repository](https://github.com/ankidroid/Anki-Android)**.
