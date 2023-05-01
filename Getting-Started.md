@@ -1,6 +1,6 @@
 ## Installation
 
-## Home Menu
+## Main Menu
 
 ## Getting Dictionaries
 
