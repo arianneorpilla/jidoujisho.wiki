@@ -1,8 +1,8 @@
-# Installation
+## Installation
 
-# Home Menu
+## Home Menu
 
-# Getting Dictionaries
+## Getting Dictionaries
 
-# Importing Dictionaries
+## Importing Dictionaries
 
