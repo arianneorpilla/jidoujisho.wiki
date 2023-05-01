@@ -6,7 +6,7 @@ The app is targeted towards language learners aiming for native-level comprehens
 
 jidoujisho is free and open source software, made available under the **[GNU General Public License 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)**.
 
-## Using this wiki
+## Using This Wiki
 
 This wiki is intended to serve both users and developers as a knowledge base for the jidoujisho project.  Navigate to each section with the table of contents to seek information on a particular topic.
 
